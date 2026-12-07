@@ -6,4 +6,74 @@
     <BuildType Name="Release" />
   </Configurations>
   <Project Path="USToxins/USToxins.csproj" />
+  <Folder Name="/XML/1.7/Defs/Antifreeze/">
+    <File Path="../1.7/Defs/Antifreeze/Defs_Antifreeze.xml" />
+  </Folder>
+  <Folder Name="/XML/1.7/Defs/NH4Fetiliser/">
+    <File Path="../1.7/Defs/NH4Fetiliser/Defs_NH4Fert.xml" />
+  </Folder>
+  <Folder Name="/XML/1.7/Defs/Toxins/">
+    <File Path="../1.7/Defs/Toxins/Defs_Blightkiller.xml" />
+    <File Path="../1.7/Defs/Toxins/Defs_Filthkiller.xml" />
+    <File Path="../1.7/Defs/Toxins/Defs_InsectKiller.xml" />
+    <File Path="../1.7/Defs/Toxins/Defs_MindKiller.xml" />
+    <File Path="../1.7/Defs/Toxins/Defs_Plantkiller.xml" />
+    <File Path="../1.7/Defs/Toxins/Defs_Sprayer_Base.xml" />
+    <File Path="../1.7/Defs/Toxins/Defs_TangleKiller.xml" />
+    <File Path="../1.7/Defs/Toxins/Defs_Treekiller.xml" />
+    <File Path="../1.7/Defs/Toxins/Defs_Weedkiller.xml" />
+  </Folder>
+  <Folder Name="/XML/1.7/Defs/Poppers/">
+    <File Path="../1.7/Defs/Poppers/Defs_USBlightPopper.xml" />
+    <File Path="../1.7/Defs/Poppers/Defs_USInsectPopper.xml" />
+  </Folder>
+  <Folder Name="/XML/1.7/Defs/Stinkroot/">
+    <File Path="../1.7/Defs/Stinkroot/Defs_Stinkroot.xml" />
+  </Folder>
+  <Folder Name="/XML/About/">
+    <File Path="../About/about.xml" />
+  </Folder>
+  <Folder Name="/XML/1.7/Defs/Shells and IDEs/">
+    <File Path="../1.7/Defs/Shells and IDEs/Defs_US_ShellsIDEs.xml" />
+  </Folder>
+  <Folder Name="/XML/1.7/Defs/TearGas/">
+    <File Path="../1.7/Defs/TearGas/Defs_USTearGas.xml" />
+  </Folder>
+  <Folder Name="/XML/1.7/Defs/">
+    <File Path="../1.7/Defs/Defs_US_generic.xml" />
+    <File Path="../1.7/Defs/Defs_USFilthBase.xml" />
+  </Folder>
+  <Folder Name="/XML/Languages/English/Keyed/">
+    <File Path="../Languages/English/Keyed/LanguageData.xml" />
+  </Folder>
+  <Folder Name="/XML/1.7/Defs/Tangleroot/">
+    <File Path="../1.7/Defs/Tangleroot/Defs_TangleRoot.xml" />
+    <File Path="../1.7/Defs/Tangleroot/Defs_TangleThornJuice.xml" />
+  </Folder>
+  <Folder Name="/XML/1.7/Defs/Glowers/">
+    <File Path="../1.7/Defs/Glowers/Defs_GlowLiquid.xml" />
+  </Folder>
+  <Folder Name="/XML/1.7/Defs/Grenades/">
+    <File Path="../1.7/Defs/Grenades/Defs_USGrenades.xml" />
+  </Folder>
+  <Folder Name="/XML/1.7/Defs/ResearchProjectDefs/">
+    <File Path="../1.7/Defs/ResearchProjectDefs/Defs_Research_Toxins.xml" />
+  </Folder>
+  <Folder Name="/XML/1.7/Defs/AcidGas/">
+    <File Path="../1.7/Defs/AcidGas/Defs_USAcidGas.xml" />
+  </Folder>
+  <Folder Name="/XML/1.7/Patches/">
+    <File Path="../1.7/Patches/Patch_AY_NH4Fert.xml" />
+    <File Path="../1.7/Patches/Patch_GG.xml" />
+    <File Path="../1.7/Patches/Patch_Rimatomics.xml" />
+    <File Path="../1.7/Patches/Patches_LTS_Ammo.xml" />
+    <File Path="../1.7/Patches/Patches_Remote_Tech.xml" />
+    <File Path="../1.7/Patches/Patches_RimFridge.xml" />
+    <File Path="../1.7/Patches/Patches_RimPlas.xml" />
+    <File Path="../1.7/Patches/Patches_Seeds_Please.xml" />
+    <File Path="../1.7/Patches/Patches_USTearGas.xml" />
+  </Folder>
+  <Folder Name="/XML/1.7/Defs/Gas Mask/">
+    <File Path="../1.7/Defs/Gas Mask/Defs_GasMask.xml" />
+  </Folder>
 </Solution>

@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; base-uri 'none'; form-action 'none'">
+<meta name="color-scheme" content="light dark">
+<title>Utility Supplements (Continued) analysis</title>
+</head>
+<body>
+<h1>Utility Supplements (Continued) analysis</h1>
+<h3 id="avoid-redundant-instantiation-of-damageinfo-in-damageworker_usacidgas">1. <strong>Avoid Redundant Instantiation of <code>DamageInfo</code> in <code>DamageWorker_USAcidGas</code></strong></h3>
+<ul>
+<li><strong>Implementation Idea:</strong> Cache the <code>DamageInfo</code> object instead of recreating it in the <code>ApplySpecialEffectsToPart</code> method.</li>
+<li><strong>Confidence:</strong> High</li>
+<li><strong>Source:</strong> Semantic summary (no Trello card)</li>
+</ul>
+<h3 id="optimize-choosehitpart-method-in-damageworker_usacidgas">2. <strong>Optimize <code>ChooseHitPart</code> Method in <code>DamageWorker_USAcidGas</code></strong></h3>
+<ul>
+<li><strong>Implementation Idea:</strong> Use a more efficient algorithm for selecting the hit part, such as randomly selecting from a pre-filtered list of valid parts.</li>
+<li><strong>Confidence:</strong> Medium</li>
+<li><strong>Source:</strong> Semantic summary (no Trello card)</li>
+</ul>
+<h3 id="refactor-explosionstart-method-in-damageworker_usammoniafert">3. <strong>Refactor <code>ExplosionStart</code> Method in <code>DamageWorker_USAmmoniaFert</code></strong></h3>
+<ul>
+<li><strong>Implementation Idea:</strong> Break down the <code>ExplosionStart</code> method into smaller, reusable methods to improve readability and maintainability.</li>
+<li><strong>Confidence:</strong> Medium</li>
+<li><strong>Source:</strong> Semantic summary (no Trello card)</li>
+</ul>
+<h3 id="improve-error-handling-in-controller-class">4. <strong>Improve Error Handling in <code>Controller</code> Class</strong></h3>
+<ul>
+<li><strong>Implementation Idea:</strong> Add try-catch blocks around critical sections in the <code>DoSettingsWindowContents</code> method to prevent the settings window from crashing.</li>
+<li><strong>Confidence:</strong> High</li>
+<li><strong>Source:</strong> Semantic summary (no Trello card)</li>
+</ul>
+<h3 id="optimize-settings-category-access-in-controller-class">5. <strong>Optimize Settings Category Access in <code>Controller</code> Class</strong></h3>
+<ul>
+<li><strong>Implementation Idea:</strong> Cache the result of the <code>SettingsCategory</code> method to avoid repeated calculations.</li>
+<li><strong>Confidence:</strong> Medium</li>
+<li><strong>Source:</strong> Semantic summary (no Trello card)</li>
+</ul>
+
+</body>
+</html>

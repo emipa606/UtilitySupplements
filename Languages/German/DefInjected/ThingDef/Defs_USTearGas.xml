@@ -1,11 +1,10 @@
-<?xml version="1.0" encoding="utf-8"?>
+﻿<?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
   <!-- Tear Gas -->
   <Gas_USTearGas.label>Tränengas</Gas_USTearGas.label>
   <!-- Tear Gas Grenade -->
   <Weapon_USGrenade_TearGas.label>Tränengasgranate</Weapon_USGrenade_TearGas.label>
   <Weapon_USGrenade_TearGas.description>Eine Granate, die Tränengas freisetzt. Die mit dieser Granate verbundenen Chemikalien verursachen starke Reizungen und Schmerzen.</Weapon_USGrenade_TearGas.description>
-  <Weapon_USGrenade_TearGas.verbs.0.label>Werfe Tränengasgranate</Weapon_USGrenade_TearGas.verbs.0.label>
   <Grenade_USTearGas.label>Tränengasgranate</Grenade_USTearGas.label>
   <!-- Shell and IED -->
   <Shell_USTearGas.label>Tränengas-Granate</Shell_USTearGas.label>

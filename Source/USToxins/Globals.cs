@@ -1,8 +1,9 @@
+using System.Linq;
 using Verse;
 
 namespace USToxins;
 
-internal class Globals
+internal static class Globals
 {
     internal const int DryOutTime = 60000;
 
@@ -138,20 +139,16 @@ internal class Globals
     internal static bool USVictimImmuneTo(Pawn pawn, HediffDef def)
     {
         var hediffs = pawn.health.hediffSet.hediffs;
-        foreach (var hediff in hediffs)
+        foreach (var curStage in hediffs.Select(hediff => hediff.CurStage))
         {
-            var curStage = hediff.CurStage;
             if (curStage?.makeImmuneTo == null)
             {
                 continue;
             }
 
-            foreach (var hediffDef in curStage.makeImmuneTo)
+            if (curStage.makeImmuneTo.Any(hediff => hediff == def))
             {
-                if (hediffDef == def)
-                {
-                    return true;
-                }
+                return true;
             }
         }
 

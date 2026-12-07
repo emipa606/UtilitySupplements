@@ -1,11 +1,10 @@
-<?xml version="1.0" encoding="utf-8"?>
+﻿<?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
   <!-- Acid Gas -->
   <Gas_USAcidGas.label>Säuregas</Gas_USAcidGas.label>
   <!-- Acid Gas Grenade -->
   <Weapon_USGrenade_AcidGas.label>Säuregasgranate</Weapon_USGrenade_AcidGas.label>
   <Weapon_USGrenade_AcidGas.description>Eine Granate, die ätzendes Gas freisetzt. Die mit dieser Granate verbundenen Chemikalien verursachen Reizungen und Schmerzen, Verätzungen durch chemische Säuren und beeinträchtigen die Atmung erheblich.</Weapon_USGrenade_AcidGas.description>
-  <Weapon_USGrenade_AcidGas.verbs.0.label>Werfe Säuregasgranate</Weapon_USGrenade_AcidGas.verbs.0.label>
   <Grenade_USAcidGas.label>Säuregasgranate</Grenade_USAcidGas.label>
   <!-- Shell and IED -->
   <Shell_USAcidGas.label>Säuregas-Granate</Shell_USAcidGas.label>

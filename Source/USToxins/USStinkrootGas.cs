@@ -32,15 +32,15 @@ public class USStinkrootGas : Gas
         for (var index = 0; index < Thinglist.Count; index++)
         {
             var thing = Thinglist[index];
-            if (thing is Pawn && thing.Position == TargetCell)
+            switch (thing)
             {
-                DoUSStinkRootGasToxic(thing);
-            }
-
-            if (thing is Plant plant && plant.def.plant.purpose != PlantPurpose.Health &&
-                plant.def.defName != "Plant_USStinkroot")
-            {
-                DoUSToxicDamage(plant);
+                case Pawn when thing.Position == TargetCell:
+                    DoUSStinkRootGasToxic(thing);
+                    break;
+                case Plant plant when plant.def.plant.purpose != PlantPurpose.Health &&
+                                      plant.def.defName != "Plant_USStinkroot":
+                    DoUSToxicDamage(plant);
+                    break;
             }
         }
     }

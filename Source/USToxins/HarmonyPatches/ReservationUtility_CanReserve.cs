@@ -6,7 +6,7 @@ using Verse.AI;
 namespace USToxins;
 
 [HarmonyPatch(typeof(ReservationUtility), nameof(ReservationUtility.CanReserve))]
-public class ReservationUtility_CanReserve
+public static class ReservationUtility_CanReserve
 {
     public static void Postfix(ref bool __result, LocalTargetInfo target)
     {

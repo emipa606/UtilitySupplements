@@ -4,7 +4,7 @@ using Verse;
 namespace USToxins;
 
 [HarmonyPatch(typeof(Verb_Shoot), "TryCastShot")]
-public class Verb_Shoot_TryCastShot
+public static class Verb_Shoot_TryCastShot
 {
     [HarmonyPostfix]
     public static void Postfix(ref bool __result, ref Verb_Shoot __instance)

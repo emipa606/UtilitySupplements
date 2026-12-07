@@ -8,7 +8,7 @@ namespace USToxins;
 
 // ReSharper disable all ForCanBeConvertedToForeach
 [HarmonyPatch(typeof(Plant), nameof(Plant.TickLong))]
-public class Plant_TickLong
+public static class Plant_TickLong
 {
     public static float toxRatio = Settings.USToxLevels / 100f;
 
